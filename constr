@@ -1,0 +1,19 @@
+class parent{
+    parent(){
+        System.out.println("hello");
+    }
+}
+
+class child extends parent{
+   child(){
+        System.out.println("hi");
+    }
+}
+
+
+public class Main{
+    public static void main(String[]args){
+        child obj = new child();
+
+    }
+}
